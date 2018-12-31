@@ -1,0 +1,28 @@
+Monitor the Log of Aliyun SLB, with given Aliyun Configuration.
+If in certain period, from certain IP called certain request URI too many times, an alert would be reported.
+By default, the alert would be written to log file.
+If Dingtalk Robot is given, the alert would be sent through it as well.
+
+## Sample Properties File Content
+
+```properties
+task.type=FloodAttackWarnTask
+task.name=TEST-HackFloodSensorSample
+aliyun.ak.id=***
+aliyun.ak.secret=***
+aliyun.sls.endpoint=***.log.aliyuncs.com
+aliyun.sls.project=***
+aliyun.sls.logstore=***
+option.where-host=
+option.where-uri=
+option.period-in-second=60
+option.frequency-limit=10
+option.alert.dingtalk-robot=https://oapi.dingtalk.com/robot/send?access_token=***
+```
+
+### Special Property Description
+
+* option.where-host: Hosts, split by comma, or any space; empty or omit would neglect this limit 
+* option.where-uri: Request URI, split by comma, or any space; empty or omit would neglect this limit 
+* option.period-in-second: search in recent seconds
+* option.frequency-limit: safe request count standard, if beyond, alert
