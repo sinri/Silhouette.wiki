@@ -13,11 +13,11 @@ aliyun.ak.secret=***
 aliyun.sls.endpoint=***.log.aliyuncs.com
 aliyun.sls.project=***
 aliyun.sls.logstore=***
+option.alert.dingtalk-robot=https://oapi.dingtalk.com/robot/send?access_token=***
 option.where-host=
 option.where-uri=
 option.period-in-second=60
 option.frequency-limit=10
-option.alert.dingtalk-robot=https://oapi.dingtalk.com/robot/send?access_token=***
 ```
 
 ### Special Property Description
