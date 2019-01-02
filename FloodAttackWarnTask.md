@@ -14,6 +14,7 @@ aliyun.sls.endpoint=***.log.aliyuncs.com
 aliyun.sls.project=***
 aliyun.sls.logstore=***
 option.alert.dingtalk-robot=https://oapi.dingtalk.com/robot/send?access_token=***
+option.need-uri=NO
 option.where-host=
 option.where-uri=
 option.period-in-second=60
@@ -26,3 +27,4 @@ option.frequency-limit=10
 * option.where-uri: Request URI, split by comma, or any space; empty or omit would neglect this limit 
 * option.period-in-second: search in recent seconds
 * option.frequency-limit: safe request count standard, if beyond, alert
+* option.need-uri: (Since 1.1) YES or NO. Default was YES in 1.0, as of 1.1, default became NO. If YES, request uri is also be grouped.
