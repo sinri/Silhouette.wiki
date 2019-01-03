@@ -14,11 +14,12 @@ aliyun.sls.endpoint=***.log.aliyuncs.com
 aliyun.sls.project=***
 aliyun.sls.logstore=***
 option.alert.dingtalk-robot=https://oapi.dingtalk.com/robot/send?access_token=***
-option.need-uri=NO
+option.sum-by-client-ip=NO
 option.where-host=
 option.where-uri=
 option.period-in-second=60
 option.frequency-limit=10
+option.frequency-limit-by-client-ip=200
 ```
 
 ### Special Property Description
@@ -27,4 +28,8 @@ option.frequency-limit=10
 * option.where-uri: Request URI, split by comma, or any space; empty or omit would neglect this limit 
 * option.period-in-second: search in recent seconds
 * option.frequency-limit: safe request count standard, if beyond, alert
-* option.need-uri: (Since 1.1) YES or NO. Default was YES in 1.0, as of 1.1, default became NO. If YES, request uri is also be grouped.
+* option.sum-by-client-ip: (Since 1.2) YES or NO. Default was YES in 1.0, as of 1.1, default became NO. If YES, request uri is also be grouped.
+* option.frequency-limit-by-client-ip: (Since 1.2) Standard for summary by client ip.
+
+#### Historic Note
+* option.need-uri: (1.1 Only) YES or NO. Default was YES in 1.0, as of 1.1, default became NO. If YES, request uri is also be grouped.
